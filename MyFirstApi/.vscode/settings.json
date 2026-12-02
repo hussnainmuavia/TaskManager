@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/e26668de-ff11-497d-b1ba-70e0d8d147f2/resourceGroups/appsvc_linux_swedencentral/providers/Microsoft.Web/sites/task-manager-learning-api",
+    "appService.deploySubpath": "publish"
+}
